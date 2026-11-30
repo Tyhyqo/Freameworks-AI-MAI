@@ -1,6 +1,6 @@
 # Фреймворки ИИ. Лабораторные работы
 
-Мазепа Илья Алексеевич
+Мазепа Илья Алексеевич Группа: М8О-409Б-23
 
 - Классификация: [Rice (Cammeo and Osmancik)](https://archive.ics.uci.edu/dataset/545/rice+cammeo+and+osmancik). Определение сорта риса по геометрическим признакам зерна.
 - Регрессия: [Airfoil Self-Noise](https://archive.ics.uci.edu/dataset/291/airfoil+self+noise). Прогноз уровня шума аэродинамического профиля.
